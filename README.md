@@ -45,7 +45,7 @@ Cybersecurity Enthusiast | AI Developer | CSE Student
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/Feroz166
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/mohammed-feroz-935ba532b/
 
 <p align="center">
   <b>Learning | Building | Securing the Digital World</b>
